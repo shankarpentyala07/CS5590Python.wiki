@@ -2,9 +2,10 @@
 
 ### with Linear regression. 
 
-### The data set being used here is diabetes data set  and the prediction variable is bmi and response is ### ###diabetes levels.
+### The data set being used here is diabetes data set  and the prediction variable is bmi and response is
+### diabetes levels.
 
-### Source code:
+### Source code and regression metrics:
 ![1](https://github.com/shankarpentyala07/CS5590Python/blob/master/Lab3/Documentation/LRSourcecode.png)
 
 ### Train data visualization
