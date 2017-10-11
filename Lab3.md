@@ -1,16 +1,18 @@
-###Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination ###with Linear regression. 
-###The data set being used here is diabetes data set  and the prediction variable is bmi and response is diabetes levels.
-###Source code:
+### Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination ### with Linear regression. 
+### The data set being used here is diabetes data set  and the prediction variable is bmi and response is ### diabetes levels.
+### Source code:
 ![1](https://github.com/shankarpentyala07/CS5590Python/blob/master/Lab3/Documentation/LRSourcecode.png)
-###Train data visualization
+### Train data visualization
+
 ![2](https://github.com/shankarpentyala07/CS5590Python/blob/master/Lab3/Documentation/LRTrain.png)
-###Test data visualization
+### Test data visualization
 ![3](https://github.com/shankarpentyala07/CS5590Python/blob/master/Lab3/Documentation/LRtest.png)
 
-###Implement Kmeans clustering on customers.csv file provided into five clusters
-###Kmeans source code sample
+### Implement Kmeans clustering on customers.csv file provided into five clusters
+### Kmeans source code sample
+
 ![4](https://github.com/shankarpentyala07/CS5590Python/blob/master/Lab3/Documentation/Kmeanssource.png)
-###Kmeans cluster visualization
+### Kmeans cluster visualization
 ![5](https://github.com/shankarpentyala07/CS5590Python/blob/master/Lab3/Documentation/Kmeansouput.png)
 
 ###3)Implement SVM classification
