@@ -6,7 +6,7 @@
 
 ![3](https://github.com/shankarpentyala07/CS5590Python/blob/master/DeepLearningLab1/Documentation/Documentation/Documentation/DatasetDllab1.png)
 
-###Loss is measured using cross entropy.
+### Loss is measured using cross entropy.
 
 ![1](https://github.com/shankarpentyala07/CS5590Python/blob/master/DeepLearningLab1/Documentation/Documentation/Documentation/Dllab1loss.png)
 
