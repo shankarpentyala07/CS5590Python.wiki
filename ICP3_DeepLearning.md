@@ -3,7 +3,10 @@
 ![1](https://github.com/shankarpentyala07/CS5590Python/blob/master/ICP3_DeepLearning/ICP3_DL_TensorBoard1.png)
 ### 2.one is changing learning rate to change the loss 
 
+### Learning Rate = 1.0
 ![2](https://github.com/shankarpentyala07/CS5590Python/blob/master/ICP3_DeepLearning/ICP3_2%5B1%5D.png)
+
+### Learning Rate = 1.5
 
 ![3](https://github.com/shankarpentyala07/CS5590Python/blob/master/ICP3_DeepLearning/ICP3_LR1.png)
 
