@@ -10,21 +10,34 @@ II. Objectives
 III. Approaches/Methods
 
 1.Implemented using Multi layer neural networks.
+
 2.Methods are Feed forward convolution network CNN
+
 3.Back propagation RNN.
+
 4.Special case of RNN.i.e..LSTM.
 
 IV. Work flow
 
 1.Import IMDB data set.
+
 2.Set the training parameters
+
 3.Define the Embedding Dimensions
+
 4.Start with an efficient embedding layer which maps our vocab indices into embedding_dims dimensions
-5.We add a Convolution1D,RNN,LSTM appropriately which will learn filters word group filters of size filter length
+
+5.We add a Convolution1D,RNN,LSTM appropriately which will learn filters word group filters of size filter 
+
+length
 6.We use max pooling.
+
 7.Add the hidden layers.
+
 8.Project onto a single output layer and squash it with a sigmoid.
+
 9.Training the model(RNN,LSTM or convolution N/W approach.choose the appropriate one)
+
 10.Evaluate the model
 
 V. Dataset
@@ -39,11 +52,17 @@ The data set is a combination of both positive and negative reviews.
 VI. Parameters
 
 1.No of Samples
+
 2.Batch size
+
 3.Learning rate
+
 4..cost/loss function
+
 5..Optimizer
+
 6..Loss
+
 7..Accuracy
 
 VII. Evaluation & Discussion
