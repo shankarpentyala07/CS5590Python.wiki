@@ -69,9 +69,9 @@ VII. Evaluation & Discussion
 
 CNN:
 
-
+![1](https://github.com/shankarpentyala07/CS5590Python/blob/master/DeepLearningLab3/Documentation/CNN.png)
 RNN:
-
+![2](https://github.com/shankarpentyala07/CS5590Python/blob/master/DeepLearningLab3/Documentation/RNN.png)
 
 
 
@@ -98,7 +98,7 @@ RNN:
 
 LSTM:
 
-
+![3](https://github.com/shankarpentyala07/CS5590Python/blob/master/DeepLearningLab3/Documentation/LSTM.png)
 
 
 VIII. Conclusion
